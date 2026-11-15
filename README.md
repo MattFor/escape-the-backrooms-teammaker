@@ -1,4 +1,4 @@
-# escape-the-backrooms-teammaker
+# Escape the Backrooms Teammaker
 
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE.txt)
 
